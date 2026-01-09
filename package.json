@@ -1,0 +1,46 @@
+{
+  "name": "lspd2",
+  "version": "1.0.0",
+  "displayName": "D2Lang LSP",
+  "description": "LSP for D2 diagram language",
+  "publisher": "RohanShetty",
+  "engines": {
+    "vscode": "^1.108.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "activationEvents": [
+    "onLanguage:d2"
+  ],
+  "main": "./client/out/extension",
+  "contributes": {
+    "languages": [
+      {
+        "id": "d2",
+        "extensions": [
+          ".d2"
+        ],
+        "aliases": [
+          "D2",
+          "d2"
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "compile": "tsc -b client server",
+    "watch": "tsc -b -w client server",
+    "clean": "rm -rf client/out server/out"
+  },
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "@types/vscode": "^1.108.0",
+    "typescript": "^5.7.2",
+    "vscode-languageclient": "^9.0.1",
+    "vscode-languageserver": "^9.0.1",
+    "vscode-languageserver-textdocument": "^1.0.12"
+  }
+}
